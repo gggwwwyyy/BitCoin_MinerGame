@@ -1,0 +1,9 @@
+{
+  "name": "bitcoin-miner-game",
+  "version": "0.1.0",
+  "description": "比特幣挖礦模擬遊戲（大學專題）",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
